@@ -7,7 +7,7 @@ function isValid(value) {
 
 function App() {
 
-    let [counter, setCounter] = useState(0);
+    const [counter, setCounter] = useState(0);
 
     const addValue = () => {
         const nextValue = counter + 1;
