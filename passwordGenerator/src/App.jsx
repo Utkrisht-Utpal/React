@@ -20,10 +20,10 @@ function App() {
 			</div>
 			<div className='text-white flex gap-2'>
 				<label htmlFor="slider">Length {length}:</label>
-				<input type="range" name='slider' id='slider' min={1} max={17} value={length}
+				<input type="range" name='slider' id='slider' min={2} max={16} value={length}
 					onChange={(e) => {
 						setLength(Number(e.target.value));
-						setPassword(Math.floor(Math.random() * 10));
+						setPassword(generatePass(length, numbersAllowed, charAllowed));
 					}
 					}
 				/>
